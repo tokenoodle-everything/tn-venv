@@ -6,6 +6,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.2.0] — 2026-12-05
+
 ### Added
 - Add `.vscode/launch.json`.
 - Add `__version__` variable in `scripts/fetch_shields_badges.py`.
