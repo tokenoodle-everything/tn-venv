@@ -5,9 +5,12 @@ repository root. Summary:
 
 ## Reporting a vulnerability
 
-Do not open a public issue. Email the maintainers listed in `SECURITY.md`
-with a description, reproduction steps, and the affected versions. You will
-receive an acknowledgement within 72 hours.
+**Please do not open a public GitHub issue for security reports.**
+
+Instead, report it privately through
+[GitHub Security Advisories](https://github.com/tokenoodle-everything/tn-venv/security/advisories/new)
+(Security → Advisories → "Report a vulnerability"), or email the
+maintainers at **security@tokenoodle.com** — whichever you prefer.
 
 ## Scope notes
 
